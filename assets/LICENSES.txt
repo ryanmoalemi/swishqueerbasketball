@@ -1,0 +1,30 @@
+Photo credits for swishqueerbasketball.com
+
+1. eugene-field-park-court.jpg
+   Source file: Eugene Field Park - Chicago - Basketball Court2.JPG
+   https://commons.wikimedia.org/wiki/File:Eugene_Field_Park_-_Chicago_-_Basketball_Court2.JPG
+   Photographer: IvoShandor
+   License: CC BY-SA 3.0
+   https://creativecommons.org/licenses/by-sa/3.0
+   Note: Resized for the web. This is a public Chicago park court, not a photo of any club.
+
+2. united-center.jpg
+   Source file: United Center 1.jpg
+   https://commons.wikimedia.org/wiki/File:United_Center_1.jpg
+   Photographer: Alacoolwiki
+   License: CC BY-SA 4.0
+   https://creativecommons.org/licenses/by-sa/4.0
+   Note: Resized for the web.
+
+3. chicago-sky-wintrust-arena.jpg
+   Source file: Chicago Sky game at Wintrust Arena.jpg
+   https://commons.wikimedia.org/wiki/File:Chicago_Sky_game_at_Wintrust_Arena.jpg
+   Photographer: WOWyerrr
+   Date: June 4, 2024
+   License: CC0 1.0
+   https://creativecommons.org/publicdomain/zero/1.0/
+   Note: Resized for the web.
+
+Fonts
+- Barlow Condensed and DM Sans, SIL Open Font License, via Fontsource.
+  The previous Newsreader and Source Sans 3 files were removed during the community redesign.
