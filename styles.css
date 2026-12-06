@@ -166,6 +166,7 @@ a:hover { color: var(--pink); }
   min-height: 0;
 }
 .hero-bg,
+.hero-bg picture,
 .hero-bg img {
   position: absolute;
   inset: 0;
@@ -174,7 +175,7 @@ a:hover { color: var(--pink); }
 }
 .hero-bg img {
   object-fit: cover;
-  object-position: center 42%;
+  object-position: center 35%;
 }
 .hero-bg { z-index: -2; }
 .hero-overlay {
